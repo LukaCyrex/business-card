@@ -1,0 +1,70 @@
+body {
+    margin: 20px;
+    /*
+    Challenge:
+    Find a web safe font you like, and add it 
+    to your card.
+    */
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.avatar {
+    width: 170px;
+        height: 220px;
+}
+@keyframes myAnimation {
+    0%   {background-color: #ffd94a;}
+  25%  {background-color: #f2e86d;}
+  50%  {background-color: #ffb400;}
+  100% {background-color: #ffd94a;}
+}
+.card {
+    font-size: 18px;
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    background: #ffd94a;
+    color: #982092;
+    border: 6px solid #d8cefe;
+    border-radius: 20px;
+    box-shadow: 10px 10px 10px #98bdc6;
+    text-shadow: -1px -1px 0px #3c0078, 1px 1px 1px #3c0078;
+    transition: width 2s, height 4s, background-color 3s;
+    animation-name: myAnimation;
+    animation-duration: 8s;
+    animation-iteration-count: infinite;
+    animation-delay: 2s;
+
+        
+    /*
+    Challenge:
+    Find a color palette you like on Coolors.co
+    and use it in your business card.
+     */
+}
+.card:hover{
+    width: 450px;
+    height: 250px;
+}
+.info{
+    margin-top: 30px;
+}
+.border-blue {
+    border: 1px dotted blue;
+}
+
+/*
+Stretch goals:
+Find other ways you can personalize 
+the design of your business card, e.g.:
+- change the border(s)
+- add border radius
+- shuffle the layout
+- shadows        🤯
+- hover effects  🤯🤯
+- animations     🤯🤯🤯
+*/
+
